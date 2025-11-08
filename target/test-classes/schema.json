@@ -1,0 +1,52 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "status": {
+      "type": "string"
+    },
+    "id": {
+      "type": "integer"
+    },
+    "data": {
+      "type": "array",
+      "items": [
+        {
+          "type": "object",
+          "properties": {
+            "movie": {
+              "type": "string"
+            },
+            "percentageViewed": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "movie",
+            "percentageViewed"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "movie": {
+              "type": "string"
+            },
+            "percentageViewed": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "movie",
+            "percentageViewed"
+          ]
+        }
+      ]
+    }
+  },
+  "required": [
+    "status",
+    "id",
+    "data"
+  ]
+}
